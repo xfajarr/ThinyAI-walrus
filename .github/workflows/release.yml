@@ -62,7 +62,7 @@ jobs:
       #  b) If main was just merged from a "Version Packages" PR → publishes
       #     to npm and creates GitHub Releases.
       - name: Create release PR or publish
-        uses: changesets/action@c8bada60c408975afd1a20b3db81d6eee6789308 # v1.5.0
+        uses: changesets/action@a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d # v1.5.0
         with:
           publish: pnpm release
           title: "chore: release packages"
